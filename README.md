@@ -22,6 +22,6 @@ I am a Data Analyst with production experience at a Tier 1 global bank (HSBC). I
 ---
 
 ### 📫 Reach Me
-- 💼 [LinkedIn](https://linkedin.com/in/kevinsunil)
+- 💼 [LinkedIn](https://www.linkedin.com/in/kevin-sunil-038652290)
 - 📧 kevinsunil26062002@gmail.com
 
