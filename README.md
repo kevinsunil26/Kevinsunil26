@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Kevin Sunil 👋 
 
-<!--
-**kevinsunil26/Kevinsunil26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | SQL, Power BI & Python Expert | ETL Pipelines, Spark, Terraform, Databricks | 
+**Based in Sydney | Full Working Rights | Available for Immediate Start**
 
-Here are some ideas to get you started:
+I am a Data Analyst with production experience at a Tier 1 global bank (HSBC). I specialize in optimizing SQL codebases, building automated ETL pipelines, and delivering executive-ready insights for multi-billion dollar portfolios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Stack
+- **Languages:** SQL (Teradata, Snowflake, MS SQL), Python (Pandas, Scikit-learn), PySpark, C++
+- **Tools:** Power BI (DAX), Tableau, Databricks, Excel (Power Query)
+- **Domain:** Credit Risk (PD/LGD/EAD), Basel III Reporting, Data Governance
+
+---
+
+### 🚀 Top Projects
+- **[Capital Structuring Analysis]**: End-to-end analysis of a $500M loan portfolio under Basel III.
+- **[Movie Recommendation System]**: Engineered a collaborative filtering engine with A/B testing.
+- **[Credit Card Spending Trends]**: Interactive Tableau dashboard performing EDA on high-volume transactions.
+
+---
+
+### 📫 Reach Me
+- 💼 [LinkedIn](https://linkedin.com/in/kevinsunil)
+- 📧 kevinsunil26062002@gmail.com
+
